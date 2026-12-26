@@ -14,11 +14,13 @@ import BlogPagee from './pages/BlogPage';
 import { ExtraviadosPage } from './pages/Extraviados';
 import { usePublicidads } from './hooks/usePublicidadData';
 import ServicePage from './pages/ServicePage';
+import { VisitorTracker } from './components/VisitorTracker';
 
 function App() {
   const {data} = usePublicidads()
   return (
     <Router>
+      <VisitorTracker />
       <div className="d-flex">
         {/* Sidebar / Header Lateral */}
         <Sidebar />

@@ -12,3 +12,5 @@ export const servicesGet: string = backendUrl + "servis";
 //export const servicesGet: string = "servicesFalsos.txt";
 export const eventosGet: string = backendUrl + "events";
 export const extraviadosGet: string = backendUrl + "missings";
+
+export const visitPost: string = backendUrl + 'visits'
